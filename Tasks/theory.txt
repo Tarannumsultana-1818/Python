@@ -1,0 +1,38 @@
+polymorphism:
+it allows the same function or method name to behave diff depending on thre object
+
+
+why do we need:
+
+-code reusability
+-flexibilty
+-clean code
+-supports scalability
+
+
+
+types
+1. comppile time:
+  -also called as method overloading
+   -same function name but with diff parameters
+    -it can be achieved by using default arguments
+
+  2.run time polymorphism:
+    -also called as method overriding
+    -it has same method name but diff implementation in diff classes
+    -it is decided at runtime
+
+   3.operator polymorphism:
+   -same operator works diff for diff data types
+
+   ex:+ ->adds number
+      +->joins strings
+
+   4.duck typing:
+    -it decides whether an object is usable based on its behaviur ,not its type
+
+    conclusion:
+    it allows the same function ,ethod ,or operator to behave diff based on object or data type,making ccode flexible,reusable,and esy to maintain 
+
+
+  
